@@ -1,0 +1,8 @@
+# Zephyr build output
+build/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
