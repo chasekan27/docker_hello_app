@@ -1,0 +1,13 @@
+manifest:
+  remotes:
+    - name: zephyrproject
+      url-base: https://github.com/zephyrproject-rtos
+
+  projects:
+    - name: zephyr
+      remote: zephyrproject
+      revision: v4.3.0
+      import: true  # <--- Essential for Windows to download the HALs
+
+  self:
+    path: hello_app
